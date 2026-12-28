@@ -6,7 +6,7 @@ The driver is a husky. He has not passed any tests.
 
 ![Sakura in Assetto Corsa](media/screenshots/hero.jpg)
 
-**[Watch the trailer](media/sakura_trailer.mp4)** · [vertical version](media/sakura_reel_vertical.mp4)
+
 
 ## What works
 
