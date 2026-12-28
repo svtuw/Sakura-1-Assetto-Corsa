@@ -1,0 +1,7 @@
+{ id='pass3', s=0.96, v=70, dur=7, shot=2.8, opp={{d=-150,v=190,off=3.4},{d=-178,v=190,off=3.4},{d=-206,v=190,off=3.4}}, cam=function(c,t,u) return flat(c,0,1.5,6.4), flat(c,fv(.35,0),.7,-3), fv(48,32) end },
+{ id='pass3b', s=0.96, v=70, dur=7, shot=2.8, opp={{d=-150,v=190,off=3.4},{d=-178,v=190,off=3.4},{d=-206,v=190,off=3.4}}, cam=function(c,t,u) return flat(c,0,1.7,-7.5), flat(c,0,.6,6), fv(48,32) end },
+{ id='drone', s=0.02, v=70, dur=7, shot=3, cam=function(c,t,u) return flat(c,mix(1,-2,u),mix(2.2,9,ease(u)),mix(-6,-9,ease(u))), flat(c,0,.3,1.5), fv(46,32) end },
+{ id='top', s=0.04, v=70, dur=5, shot=2, cam=function(c,t,u) return flat(c,.01,10.5,mix(-1.3,-.3,u)), flat(c,0,0,.2), fv(46,34) end },
+{ id='track', s=0.49, v=60, dur=6, shot=3, cam=function(c,t,u,s) return side(s,48,-.95,.7), flat(c,0,.6,0), fv(34,18) end },
+{ id='livery', s=0.02, v=70, dur=7, shot=3.5, cam=function(c,t,u) return flat(c,-4.0,.75,mix(-2.6,2.2,ease(u))), flat(c,0,.5,mix(-1.9,1.5,ease(u))), fv(48,28) end },
+{ id='front34', s=0.02, v=70, dur=6, shot=3.5, cam=function(c,t,u) return flat(c,mix(3.4,2.4,u),.6,7.4), flat(c,0,.55,.2), fv(42,24) end },

@@ -1,0 +1,6 @@
+{ id='husky', s=0.90, v=70, dur=2.5, shot=1, cam=function(c,t,u) return rel(c,.02,.86,2.10), rel(c,0,.745,1.05), 24 end },
+{ id='windshield', s=0.90, v=70, dur=2.5, shot=1, cam=function(c,t,u) return rel(c,-.25,1.12,4.6), rel(c,0,.66,1.2), 15 end },
+{ id='cockpit', s=0.20, v=60, cockpit=true, dur=2.5, shot=1, cam=function(c,t,u) return rel(c,0,.80,.95), rel(c,0,.66,2.2), 52 end },
+{ id='nordschleife', s=0.42, v=60, dur=3, shot=1.5, cam=function(c,t,u) return flat(c,-3.0,.7,7.4), flat(c,0,.6,.2), 26 end },
+{ id='overtaken', s=0.882, v=70, dur=4.5, shot=2.55, opp={{d=-175,v=215,off=3.2}}, cam=function(c,t,u) return flat(c,-.6,1.4,6.4), flat(c,.2,.75,-3), 30 end },
+{ id='regen', s=0.882, v=70, cockpit=true, dur=5, start=function() ac.store('.film.regen',.8) end, cam=function(c,t,u) return rel(c,0,.77,1.10), rel(c,0,.655,1.5), 27 end },

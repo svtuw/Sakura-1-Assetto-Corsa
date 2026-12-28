@@ -1,0 +1,9 @@
+# team CAD, PDFs and photos: large and not cleared for publishing
+Context/
+.claude/
+build/cache/
+media/raw/
+__pycache__/
+*.pyc
+# the zip goes on the Releases page, it is too big for the repository
+release/

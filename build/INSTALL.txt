@@ -1,0 +1,16 @@
+UW Solar "Sakura" #86 for Assetto Corsa
+
+You need Assetto Corsa (PC) and Custom Shaders Patch: https://acstuff.club/patch/
+
+1. Close the game.
+2. Open your Assetto Corsa folder. In Steam: right-click the game > Manage > Browse local files.
+3. Drag the "content" and "apps" folders from this zip into it. Say yes if Windows asks to merge folders.
+4. Start the game and pick "UW Solar Sakura #86". Shift into 1st to drive.
+
+Racing against other Sakuras: choose "UW Solar Sakura #86 (AI opponent)" for the opponents, not the normal car.
+
+To remove it, delete:
+  content/cars/uw_sakura_2026
+  content/cars/uw_sakura_2026_ai
+  content/driver/uw_sakura_driver.kn5
+  apps/lua/SakuraEnergy
